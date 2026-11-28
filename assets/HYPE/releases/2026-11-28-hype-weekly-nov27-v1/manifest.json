@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-11-28-hype-weekly-nov27-v1",
+  "asset": "HYPE",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 61916,
+      "sha256": "b0ae891447533035e14651c66586cfe65b4911a79b8d0b7655161b8398f2ba4e"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 2996,
+      "sha256": "182ff31a1892249f949fb1e431ab7f75075a5bb11a8547b247201d098543f435"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 418747,
+      "sha256": "7a6396a1298e18e44ad34b181b7a652c829b0c5a359d6b10626123403aef68e7"
+    }
+  ]
+}
