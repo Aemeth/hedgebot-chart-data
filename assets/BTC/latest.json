@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "asset": "BTC",
-  "release_id": "2026-11-28-btc-weekly-nov27-v1",
-  "chart_path": "assets/BTC/releases/2026-11-28-btc-weekly-nov27-v1/chart.json",
-  "manifest_path": "assets/BTC/releases/2026-11-28-btc-weekly-nov27-v1/manifest.json",
-  "chart_sha256": "a192cbaa99820ca0c8a482def1890d7daca24b63cd19eb81b49adf8bb74c9f0f",
-  "phases_path": "assets/BTC/releases/2026-11-28-btc-weekly-nov27-v1/phases.json",
-  "phases_sha256": "04d37dad3bc373ce67fcb1cd3f94cf7c2a92e166d12c6badeacfb91f5f2959bc"
+  "release_id": "2026-12-05-btc-weekly-dec04-v1",
+  "chart_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/chart.json",
+  "manifest_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/manifest.json",
+  "chart_sha256": "23bb57244c9c1a4666dfbee1b81796cbcb2d6acb222ac55744292f57da76f36d",
+  "phases_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/phases.json",
+  "phases_sha256": "c1c70bf12ba48604f3d9f97042594c0d55aa19edc56ecc6e1b5f9c91ae14be42"
 }
