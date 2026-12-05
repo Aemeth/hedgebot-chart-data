@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-05-eth-weekly-dec04-k20-v1",
+  "asset": "ETH",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 45314,
+      "sha256": "b40087d77e7735d5325b1dd140e4c861207b232e50d7948db56c04d1f679829d"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 3853,
+      "sha256": "7eec32bc977ba37e2c6139a6d32f727a71f27d2f67d95632d509eef02bddd391"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 287482,
+      "sha256": "8d8974948c141c72bcb795e66f5f1c33bd329ecdc150d3caecdb3e4c6f1a58a0"
+    }
+  ]
+}

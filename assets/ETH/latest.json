@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "asset": "ETH",
-  "release_id": "2026-12-03-eth-weekly-nov27-k20-v1",
-  "chart_path": "assets/ETH/releases/2026-12-03-eth-weekly-nov27-k20-v1/chart.json",
-  "manifest_path": "assets/ETH/releases/2026-12-03-eth-weekly-nov27-k20-v1/manifest.json",
-  "chart_sha256": "b6b689b9e23861172ee461f3456db9b4de0d5753372407ec7fabc325c96a9dc7",
-  "phases_path": "assets/ETH/releases/2026-12-03-eth-weekly-nov27-k20-v1/phases.json",
-  "phases_sha256": "d4b8988add0f7a86418bc143cacca89e160b54fc8862716b20b4b452579c3cbc"
+  "release_id": "2026-12-05-eth-weekly-dec04-k20-v1",
+  "chart_path": "assets/ETH/releases/2026-12-05-eth-weekly-dec04-k20-v1/chart.json",
+  "manifest_path": "assets/ETH/releases/2026-12-05-eth-weekly-dec04-k20-v1/manifest.json",
+  "chart_sha256": "b40087d77e7735d5325b1dd140e4c861207b232e50d7948db56c04d1f679829d",
+  "phases_path": "assets/ETH/releases/2026-12-05-eth-weekly-dec04-k20-v1/phases.json",
+  "phases_sha256": "8d8974948c141c72bcb795e66f5f1c33bd329ecdc150d3caecdb3e4c6f1a58a0"
 }
