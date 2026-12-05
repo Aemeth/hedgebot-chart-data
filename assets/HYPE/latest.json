@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "asset": "HYPE",
-  "release_id": "2026-11-28-hype-weekly-nov27-v1",
-  "chart_path": "assets/HYPE/releases/2026-11-28-hype-weekly-nov27-v1/chart.json",
-  "manifest_path": "assets/HYPE/releases/2026-11-28-hype-weekly-nov27-v1/manifest.json",
-  "chart_sha256": "b0ae891447533035e14651c66586cfe65b4911a79b8d0b7655161b8398f2ba4e",
-  "phases_path": "assets/HYPE/releases/2026-11-28-hype-weekly-nov27-v1/phases.json",
-  "phases_sha256": "7a6396a1298e18e44ad34b181b7a652c829b0c5a359d6b10626123403aef68e7"
+  "release_id": "2026-12-05-hype-weekly-dec04-v1",
+  "chart_path": "assets/HYPE/releases/2026-12-05-hype-weekly-dec04-v1/chart.json",
+  "manifest_path": "assets/HYPE/releases/2026-12-05-hype-weekly-dec04-v1/manifest.json",
+  "chart_sha256": "7c616d008c6e999e7089f3baac99d717bf192e8077c4bf821bdcfa375126a69c",
+  "phases_path": "assets/HYPE/releases/2026-12-05-hype-weekly-dec04-v1/phases.json",
+  "phases_sha256": "b63e67cc8dd286b7b5fac1d886d4e98b78291fbe14d9c9792f15514d7c1b3656"
 }
