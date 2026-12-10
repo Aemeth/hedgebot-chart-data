@@ -18,6 +18,11 @@
       "path": "phases.json",
       "bytes": 287439,
       "sha256": "227fa0359a4f25558877e951199e0fd1dd389f52f8658915096365b4f999ce1f"
+    },
+    {
+      "path": "vol_correction.json",
+      "bytes": 8740,
+      "sha256": "0012b731e3e50b508b20a1f3571ba4bebaba8efa1d17ea199060c6481d0c060c"
     }
   ]
 }
