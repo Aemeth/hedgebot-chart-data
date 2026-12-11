@@ -23,6 +23,11 @@
       "path": "vol_correction.json",
       "bytes": 8740,
       "sha256": "147f26964d2ae9adeffb3c21e454f3aedbb6e2cfce45092c634ee08149ff2043"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8848,
+      "sha256": "1b2c9ba9f1b815a431e57488118299a410e5919f54c415f01a87b0eb273f358b"
     }
   ]
 }

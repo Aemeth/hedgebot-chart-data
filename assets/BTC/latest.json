@@ -8,5 +8,7 @@
   "phases_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/phases.json",
   "phases_sha256": "c1c70bf12ba48604f3d9f97042594c0d55aa19edc56ecc6e1b5f9c91ae14be42",
   "vol_correction_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/vol_correction.json",
-  "vol_correction_sha256": "147f26964d2ae9adeffb3c21e454f3aedbb6e2cfce45092c634ee08149ff2043"
+  "vol_correction_sha256": "147f26964d2ae9adeffb3c21e454f3aedbb6e2cfce45092c634ee08149ff2043",
+  "vol_correction_v2_path": "assets/BTC/releases/2026-12-05-btc-weekly-dec04-v1/vol_correction_v2.json",
+  "vol_correction_v2_sha256": "1b2c9ba9f1b815a431e57488118299a410e5919f54c415f01a87b0eb273f358b"
 }

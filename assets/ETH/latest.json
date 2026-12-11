@@ -8,5 +8,7 @@
   "phases_path": "assets/ETH/releases/2026-12-06-eth-weekly-dec04-k1618-v1/phases.json",
   "phases_sha256": "227fa0359a4f25558877e951199e0fd1dd389f52f8658915096365b4f999ce1f",
   "vol_correction_path": "assets/ETH/releases/2026-12-06-eth-weekly-dec04-k1618-v1/vol_correction.json",
-  "vol_correction_sha256": "0012b731e3e50b508b20a1f3571ba4bebaba8efa1d17ea199060c6481d0c060c"
+  "vol_correction_sha256": "0012b731e3e50b508b20a1f3571ba4bebaba8efa1d17ea199060c6481d0c060c",
+  "vol_correction_v2_path": "assets/ETH/releases/2026-12-06-eth-weekly-dec04-k1618-v1/vol_correction_v2.json",
+  "vol_correction_v2_sha256": "811cadd1c7a9f4eea37ffbf75d94449df73eff3cf0d8870fdd0e86b2f9be7244"
 }
