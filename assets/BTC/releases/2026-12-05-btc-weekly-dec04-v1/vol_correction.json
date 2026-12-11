@@ -212,7 +212,7 @@
    "window": "closes of the 721 candles starting t-721h .. t-1h (the last one ends at t); a missing candle takes the previous close",
    "formula": "ln rv% = c0 + sum c_i x_i + 0.5 ln Q[t, expiry) + ln 100; gap terms (g, g_*) are 0 (the sale starts at t); lnn = ln hours left; f24 / f168 / f720 = 0.5 ln(sum r^2 / Q) over the last 24 / 168 / 720 h; h168 / h720 = mean of the 0.5 ln(sum r^2 / Q) of the last 7 / 30 24-h blocks; Q = sum of the hour-of-week profile over the window"
   },
-  "source": "studies/btc-daily-options-20261203/analysis/weekly_model/WEEKLY_MODEL.json (built 2026-12-07 10:05)"
+  "source": "HedgeBot weekly volatility model (built 2026-12-07 10:05)"
  },
  "norm_rv_pct_by_hours_left": {
   "h_min": 47,

@@ -21,13 +21,13 @@
     },
     {
       "path": "vol_correction.json",
-      "bytes": 8740,
-      "sha256": "0012b731e3e50b508b20a1f3571ba4bebaba8efa1d17ea199060c6481d0c060c"
+      "bytes": 8698,
+      "sha256": "1ec8abec8ac176b4c3e39ed7f79343b084319a2edfbfde4e935b812f7340acb8"
     },
     {
       "path": "vol_correction_v2.json",
-      "bytes": 8874,
-      "sha256": "811cadd1c7a9f4eea37ffbf75d94449df73eff3cf0d8870fdd0e86b2f9be7244"
+      "bytes": 8832,
+      "sha256": "df3a39fa6aab37056b9c065c0278ab348cbac02ddb6f45b174f9428f20444ec2"
     }
   ]
 }
