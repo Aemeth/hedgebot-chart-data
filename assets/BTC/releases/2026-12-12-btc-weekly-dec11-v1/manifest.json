@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-12-btc-weekly-dec11-v1",
+  "asset": "BTC",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 47115,
+      "sha256": "e969e4d369ead6cfdb9e194df2a8cb5842f3f0ad25c6aa4679e77708f4a775d2"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 3608,
+      "sha256": "f362a73ba976e55c022545de9583231dcbe0a4803c35d0faa550eb3683c869fc"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 298054,
+      "sha256": "207a2a6e922d10b31d56a26e047b7a2b8f502c3ff23ca98137472195e9c8924c"
+    },
+    {
+      "path": "vol_correction.json",
+      "bytes": 8698,
+      "sha256": "33950e24d38db17bb8906cd2d3b8f0d8e62084db134c90cd35a4b71fcd75c8f7"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8810,
+      "sha256": "1e3316d61a235c3fb1860ec193958af6b2ecad26b636b3a522bf2b52751cfb98"
+    }
+  ]
+}
