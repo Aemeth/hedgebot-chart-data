@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-15-sol-weekly-dec11-layoutb-v1",
+  "asset": "SOL",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 42554,
+      "sha256": "7a0170dadbdd226872d201c4460a425380b40bbdf7ce767e666e0b71b62c9f60"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 2906,
+      "sha256": "1f087fefe74506cd616bd09b975d934ea68276b306cb326d8333b83370dd0cf3"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 267423,
+      "sha256": "27cc3ee7f80feb2c3dd4b293553d4a93bb8af803a51658b0da0a75229b0dd26b"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8491,
+      "sha256": "946f672a57810e6f656765304ac67e6f195333aacc5f4197b2315e6b111ea3a6"
+    }
+  ]
+}
