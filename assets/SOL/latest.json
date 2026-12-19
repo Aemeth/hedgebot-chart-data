@@ -1,12 +1,10 @@
 {
   "schema_version": "1.0.0",
   "asset": "SOL",
-  "release_id": "2026-12-15-sol-weekly-dec11-layoutb-v1",
-  "chart_path": "assets/SOL/releases/2026-12-15-sol-weekly-dec11-layoutb-v1/chart.json",
-  "manifest_path": "assets/SOL/releases/2026-12-15-sol-weekly-dec11-layoutb-v1/manifest.json",
-  "chart_sha256": "7a0170dadbdd226872d201c4460a425380b40bbdf7ce767e666e0b71b62c9f60",
-  "phases_path": "assets/SOL/releases/2026-12-15-sol-weekly-dec11-layoutb-v1/phases.json",
-  "phases_sha256": "27cc3ee7f80feb2c3dd4b293553d4a93bb8af803a51658b0da0a75229b0dd26b",
-  "vol_correction_v2_path": "assets/SOL/releases/2026-12-15-sol-weekly-dec11-layoutb-v1/vol_correction_v2.json",
-  "vol_correction_v2_sha256": "946f672a57810e6f656765304ac67e6f195333aacc5f4197b2315e6b111ea3a6"
+  "release_id": "2026-12-19-sol-weekly-dec18-v1",
+  "chart_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/chart.json",
+  "manifest_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/manifest.json",
+  "chart_sha256": "ba3a363e48bf118ca462c9593ba8a9223516b7637e1bfa837ec55794dd6c4ed6",
+  "phases_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/phases.json",
+  "phases_sha256": "3e8dadf28a2ad470c1b6c161adfa229c99b833b0f8bb8beb1c76631d379cd0ce"
 }
