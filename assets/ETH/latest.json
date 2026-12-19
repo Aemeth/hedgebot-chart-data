@@ -1,14 +1,16 @@
 {
   "schema_version": "1.0.0",
   "asset": "ETH",
-  "release_id": "2026-12-12-eth-weekly-dec11-k18-v1",
-  "chart_path": "assets/ETH/releases/2026-12-12-eth-weekly-dec11-k18-v1/chart.json",
-  "manifest_path": "assets/ETH/releases/2026-12-12-eth-weekly-dec11-k18-v1/manifest.json",
-  "chart_sha256": "3feb019dcd3430b7693135aee3fd5886640711e3a88a9639403fd6c5d5cf71e6",
-  "phases_path": "assets/ETH/releases/2026-12-12-eth-weekly-dec11-k18-v1/phases.json",
-  "phases_sha256": "e928c90076b1505cd5bad56b82821477c6d7241de0d1fae8a5f5db3b8aec3da7",
-  "vol_correction_path": "assets/ETH/releases/2026-12-12-eth-weekly-dec11-k18-v1/vol_correction.json",
-  "vol_correction_sha256": "20e8045a1e75b94d941bd0e0bdb4008b38c251a1c0b858902067dadb2a6df480",
-  "vol_correction_v2_path": "assets/ETH/releases/2026-12-12-eth-weekly-dec11-k18-v1/vol_correction_v2.json",
-  "vol_correction_v2_sha256": "a54bdf34b0bcf9a63a6c5620c503c832d5ddd4a3ae198958e4921a5f5cf4624a"
+  "release_id": "2026-12-19-eth-weekly-dec18-k18-v1",
+  "chart_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/chart.json",
+  "manifest_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/manifest.json",
+  "chart_sha256": "a6685dcc00156f853551d78e11ea5fea1c51e1707e94f10c4c0835a765b7d1c8",
+  "phases_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/phases.json",
+  "phases_sha256": "b0fcb68a6bf70d58feef60b6d59ae0a3ef4894b6992994aa6ebfd1867e062460",
+  "vol_correction_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/vol_correction.json",
+  "vol_correction_sha256": "885b4c4cc7a405ff350efa522cc9a965e6709830bcadda2682744fae58489781",
+  "vol_correction_v2_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/vol_correction_v2.json",
+  "vol_correction_v2_sha256": "f53c2260f0faeb7fb051b5a7e83fdfae855110d4ac1c6c085d38ba2a1be14cce",
+  "vol_correction_v3_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/vol_correction_v3.json",
+  "vol_correction_v3_sha256": "81d3132139ad1b11cab2400d33f75f2746641d62dd9dfef6de792135bf6158d3"
 }

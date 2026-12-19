@@ -1,0 +1,1707 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-19-eth-weekly-dec18-k18-v1",
+  "asset": "ETH",
+  "published_date": "2026-12-19",
+  "units": {
+    "distance": "USD",
+    "cost": "percent_per_year"
+  },
+  "sample": {
+    "weeks": 26,
+    "expiry_from": "2026-06-19",
+    "expiry_through": "2026-12-18",
+    "included_expiries": [
+      "2026-06-19",
+      "2026-06-26",
+      "2026-07-03",
+      "2026-07-10",
+      "2026-07-17",
+      "2026-07-24",
+      "2026-07-31",
+      "2026-08-14",
+      "2026-08-21",
+      "2026-08-28",
+      "2026-09-04",
+      "2026-09-11",
+      "2026-09-18",
+      "2026-09-25",
+      "2026-10-02",
+      "2026-10-09",
+      "2026-10-16",
+      "2026-10-23",
+      "2026-10-30",
+      "2026-11-06",
+      "2026-11-13",
+      "2026-11-20",
+      "2026-11-27",
+      "2026-12-04",
+      "2026-12-11",
+      "2026-12-18"
+    ],
+    "weeks_in_calendar_span": 27,
+    "excluded": [
+      {
+        "expiry": "2026-08-07",
+        "reason_ru": "Недостаточная исходная история для корректного расчёта."
+      }
+    ],
+    "not_included_at_original_cutoff": [],
+    "distances": 11,
+    "scenario_weeks": 572
+  },
+  "interpretation_ru": {
+    "cost": "Расходы на хеджирование приведены к году для сравнения. Меньше — дешевле. Премия от продажи опциона не включена.",
+    "points": "Точки показывают средние исторические расходы; линии — сглаженное описание этих точек.",
+    "with_hedging": "Недели, в которых хотя бы один раз открывалась защитная позиция.",
+    "openings": "Общее число открытий защитной позиции. В одной неделе их может быть несколько.",
+    "without_trades": "Недели с данными, но без открытий защитной позиции. Они входят в среднее с нулевыми расходами; это не означает отсутствия рыночного риска.",
+    "median": "Половина недель имела расходы не выше этого значения, половина — не ниже.",
+    "middle_half": "Диапазон для средней половины недельных результатов. Показывает разброс в истории, а не границы будущего результата.",
+    "omit_one": "Диапазон среднего, если по очереди исключать одну неделю, сохраняя остальные условия. Показывает влияние отдельных недель."
+  },
+  "factors_ru": [
+    "Изменения рыночной цены",
+    "Удаление от страйка",
+    "Момент открытия и время нахождения в хедже",
+    "Повторные открытия и закрытия позиций",
+    "Прибыль и убыток хеджирующих сделок",
+    "Комиссии и проскальзывание"
+  ],
+  "evidence_ru": {
+    "sample": "Длина истории измеряется неделями. Разные расстояния и варианты расчёта используют одну и ту же историю.",
+    "sensitivity": "Отдельные недели способны заметно менять среднее и выбор настроек.",
+    "future_validation": "Настройки выбраны на показанной истории. Проверка на новых, ранее не использованных неделях ещё не проведена.",
+    "scope": "Расходы на хеджирование не описывают прибыльность и риск всей опционной позиции."
+  },
+  "series": [
+    {
+      "id": "CALL",
+      "label_ru": "Хедж при росте цены",
+      "points": [
+        {
+          "distance_usd": 5,
+          "mean_cost_pct": 148.31212337746354,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 24,
+          "hedge_openings": 50,
+          "weeks_without_trades": 2,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 115.75188761835457,
+          "middle_half_week_cost_pct": [
+            66.65725237591305,
+            237.5195872678464
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.87447159977035
+          ],
+          "mean_omit_one_week_cost_pct": [
+            140.24962944857128,
+            154.2446083125621
+          ]
+        },
+        {
+          "distance_usd": 10,
+          "mean_cost_pct": 139.29730025572528,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 24,
+          "hedge_openings": 48,
+          "weeks_without_trades": 2,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 114.87097379691087,
+          "middle_half_week_cost_pct": [
+            58.76408392140586,
+            210.6649715499169
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.88552924818794
+          ],
+          "mean_omit_one_week_cost_pct": [
+            130.8737710960268,
+            144.8691922659543
+          ]
+        },
+        {
+          "distance_usd": 12.5,
+          "mean_cost_pct": 113.57595832294076,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 21,
+          "hedge_openings": 39,
+          "weeks_without_trades": 5,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 101.7985845506218,
+          "middle_half_week_cost_pct": [
+            12.06892504735738,
+            166.59380662677222
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.8866932518382
+          ],
+          "mean_omit_one_week_cost_pct": [
+            104.12352892578485,
+            118.11899665585838
+          ]
+        },
+        {
+          "distance_usd": 15,
+          "mean_cost_pct": 106.54022122103594,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 20,
+          "hedge_openings": 38,
+          "weeks_without_trades": 6,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 82.2438754428875,
+          "middle_half_week_cost_pct": [
+            5.2593222756638855,
+            126.87700632857315
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.8884392718354
+          ],
+          "mean_omit_one_week_cost_pct": [
+            96.80629249900394,
+            110.80183006987737
+          ]
+        },
+        {
+          "distance_usd": 20,
+          "mean_cost_pct": 98.63461589734682,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 19,
+          "hedge_openings": 35,
+          "weeks_without_trades": 7,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 63.00279283521087,
+          "middle_half_week_cost_pct": [
+            1.3061464794637931,
+            153.6707275873912
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.8965875955731
+          ],
+          "mean_omit_one_week_cost_pct": [
+            88.58413702941778,
+            102.58000053324069
+          ]
+        },
+        {
+          "distance_usd": 25,
+          "mean_cost_pct": 84.1897942477003,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 17,
+          "hedge_openings": 31,
+          "weeks_without_trades": 9,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 42.78778851048473,
+          "middle_half_week_cost_pct": [
+            0.0,
+            124.77925469437048
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.91113911767945
+          ],
+          "mean_omit_one_week_cost_pct": [
+            73.56094045290114,
+            87.55738601760831
+          ]
+        },
+        {
+          "distance_usd": 35,
+          "mean_cost_pct": 77.99763198306924,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 16,
+          "hedge_openings": 29,
+          "weeks_without_trades": 10,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 43.26040701518946,
+          "middle_half_week_cost_pct": [
+            0.0,
+            114.93618055580055
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            349.94606770941203
+          ],
+          "mean_omit_one_week_cost_pct": [
+            67.11969455401552,
+            81.117537262392
+          ]
+        },
+        {
+          "distance_usd": 45,
+          "mean_cost_pct": 85.30216883705462,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 16,
+          "hedge_openings": 29,
+          "weeks_without_trades": 10,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 41.232356850459745,
+          "middle_half_week_cost_pct": [
+            0.0,
+            113.61998615279164
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            452.32765719739734
+          ],
+          "mean_omit_one_week_cost_pct": [
+            70.62114930264092,
+            88.71425559053681
+          ]
+        },
+        {
+          "distance_usd": 55,
+          "mean_cost_pct": 92.42888323497854,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 16,
+          "hedge_openings": 29,
+          "weeks_without_trades": 10,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 73.44245708922236,
+          "middle_half_week_cost_pct": [
+            0.0,
+            152.0123564277853
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            425.37162268322
+          ],
+          "mean_omit_one_week_cost_pct": [
+            79.1111736570489,
+            96.1260385643777
+          ]
+        },
+        {
+          "distance_usd": 65,
+          "mean_cost_pct": 88.47710748584845,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 15,
+          "hedge_openings": 29,
+          "weeks_without_trades": 11,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 62.88546847406917,
+          "middle_half_week_cost_pct": [
+            0.0,
+            118.31066980767666
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            424.01890614302033
+          ],
+          "mean_omit_one_week_cost_pct": [
+            75.05543553956157,
+            92.01619178528239
+          ]
+        },
+        {
+          "distance_usd": 75,
+          "mean_cost_pct": 86.08882734759621,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 14,
+          "hedge_openings": 28,
+          "weeks_without_trades": 12,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 32.3381630277932,
+          "middle_half_week_cost_pct": [
+            0.0,
+            115.77461736522416
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            421.17503610165306
+          ],
+          "mean_omit_one_week_cost_pct": [
+            72.68537899743393,
+            89.53238044150005
+          ]
+        }
+      ],
+      "trend": [
+        {
+          "distance_usd": 5.0,
+          "cost_pct": 153.76739150821348
+        },
+        {
+          "distance_usd": 5.5,
+          "cost_pct": 148.90922174258355
+        },
+        {
+          "distance_usd": 6.0,
+          "cost_pct": 144.62603494283303
+        },
+        {
+          "distance_usd": 6.5,
+          "cost_pct": 140.81398120235676
+        },
+        {
+          "distance_usd": 7.0,
+          "cost_pct": 137.3940085790443
+        },
+        {
+          "distance_usd": 7.5,
+          "cost_pct": 134.30467118983802
+        },
+        {
+          "distance_usd": 8.0,
+          "cost_pct": 131.49734715236923
+        },
+        {
+          "distance_usd": 8.5,
+          "cost_pct": 128.93296292686514
+        },
+        {
+          "distance_usd": 9.0,
+          "cost_pct": 126.57969129512549
+        },
+        {
+          "distance_usd": 9.5,
+          "cost_pct": 124.4112970704795
+        },
+        {
+          "distance_usd": 10.0,
+          "cost_pct": 122.4059247315004
+        },
+        {
+          "distance_usd": 10.5,
+          "cost_pct": 120.54519434318613
+        },
+        {
+          "distance_usd": 11.0,
+          "cost_pct": 118.81351683017078
+        },
+        {
+          "distance_usd": 11.5,
+          "cost_pct": 117.19756810427936
+        },
+        {
+          "distance_usd": 12.0,
+          "cost_pct": 115.68588007743352
+        },
+        {
+          "distance_usd": 12.5,
+          "cost_pct": 114.26851892494375
+        },
+        {
+          "distance_usd": 13.0,
+          "cost_pct": 112.93682933513125
+        },
+        {
+          "distance_usd": 13.5,
+          "cost_pct": 111.6832292631353
+        },
+        {
+          "distance_usd": 14.0,
+          "cost_pct": 110.50104376492678
+        },
+        {
+          "distance_usd": 14.5,
+          "cost_pct": 109.38436937796803
+        },
+        {
+          "distance_usd": 15.0,
+          "cost_pct": 108.32796260161412
+        },
+        {
+          "distance_usd": 15.5,
+          "cost_pct": 107.32714755561473
+        },
+        {
+          "distance_usd": 16.0,
+          "cost_pct": 106.37773902290002
+        },
+        {
+          "distance_usd": 16.5,
+          "cost_pct": 105.4759779257431
+        },
+        {
+          "distance_usd": 17.0,
+          "cost_pct": 104.6184769206614
+        },
+        {
+          "distance_usd": 17.5,
+          "cost_pct": 103.80217428218894
+        },
+        {
+          "distance_usd": 18.0,
+          "cost_pct": 103.02429461821517
+        },
+        {
+          "distance_usd": 18.5,
+          "cost_pct": 102.2823152482564
+        },
+        {
+          "distance_usd": 19.0,
+          "cost_pct": 101.57393730141159
+        },
+        {
+          "distance_usd": 19.5,
+          "cost_pct": 100.89706076799884
+        },
+        {
+          "distance_usd": 20.0,
+          "cost_pct": 100.24976287920678
+        },
+        {
+          "distance_usd": 20.5,
+          "cost_pct": 99.63027930092328
+        },
+        {
+          "distance_usd": 21.0,
+          "cost_pct": 99.03698771755778
+        },
+        {
+          "distance_usd": 21.5,
+          "cost_pct": 98.468393453964
+        },
+        {
+          "distance_usd": 22.0,
+          "cost_pct": 97.92311684217748
+        },
+        {
+          "distance_usd": 22.5,
+          "cost_pct": 97.3998820874452
+        },
+        {
+          "distance_usd": 23.0,
+          "cost_pct": 96.89750742714044
+        },
+        {
+          "distance_usd": 23.5,
+          "cost_pct": 96.41489640834118
+        },
+        {
+          "distance_usd": 24.0,
+          "cost_pct": 95.95103013645348
+        },
+        {
+          "distance_usd": 24.5,
+          "cost_pct": 95.50496036934089
+        },
+        {
+          "distance_usd": 25.0,
+          "cost_pct": 95.07580334982576
+        },
+        {
+          "distance_usd": 25.5,
+          "cost_pct": 94.66273428482616
+        },
+        {
+          "distance_usd": 26.0,
+          "cost_pct": 94.26498239232521
+        },
+        {
+          "distance_usd": 26.5,
+          "cost_pct": 93.8818264482696
+        },
+        {
+          "distance_usd": 27.0,
+          "cost_pct": 93.51259077471414
+        },
+        {
+          "distance_usd": 27.5,
+          "cost_pct": 93.1566416183517
+        },
+        {
+          "distance_usd": 28.0,
+          "cost_pct": 92.81338387522871
+        },
+        {
+          "distance_usd": 28.5,
+          "cost_pct": 92.48225812313215
+        },
+        {
+          "distance_usd": 29.0,
+          "cost_pct": 92.16273792800496
+        },
+        {
+          "distance_usd": 29.5,
+          "cost_pct": 91.85432739492792
+        },
+        {
+          "distance_usd": 30.0,
+          "cost_pct": 91.55655893780971
+        },
+        {
+          "distance_usd": 30.5,
+          "cost_pct": 91.26899124503483
+        },
+        {
+          "distance_usd": 31.0,
+          "cost_pct": 90.99120742101269
+        },
+        {
+          "distance_usd": 31.5,
+          "cost_pct": 90.72281328590617
+        },
+        {
+          "distance_usd": 32.0,
+          "cost_pct": 90.46343581785025
+        },
+        {
+          "distance_usd": 32.5,
+          "cost_pct": 90.21272172374314
+        },
+        {
+          "distance_usd": 33.0,
+          "cost_pct": 89.97033612623896
+        },
+        {
+          "distance_usd": 33.5,
+          "cost_pct": 89.73596135592786
+        },
+        {
+          "distance_usd": 34.0,
+          "cost_pct": 89.50929583887711
+        },
+        {
+          "distance_usd": 34.5,
+          "cost_pct": 89.29005307075332
+        },
+        {
+          "distance_usd": 35.0,
+          "cost_pct": 89.0779606696665
+        },
+        {
+          "distance_usd": 35.5,
+          "cost_pct": 88.87275950068928
+        },
+        {
+          "distance_usd": 36.0,
+          "cost_pct": 88.67420286572431
+        },
+        {
+          "distance_usd": 36.5,
+          "cost_pct": 88.48205575302825
+        },
+        {
+          "distance_usd": 37.0,
+          "cost_pct": 88.29609414126703
+        },
+        {
+          "distance_usd": 37.5,
+          "cost_pct": 88.11610435347811
+        },
+        {
+          "distance_usd": 38.0,
+          "cost_pct": 87.94188245676315
+        },
+        {
+          "distance_usd": 38.5,
+          "cost_pct": 87.77323370393285
+        },
+        {
+          "distance_usd": 39.0,
+          "cost_pct": 87.60997201368198
+        },
+        {
+          "distance_usd": 39.5,
+          "cost_pct": 87.45191948619055
+        },
+        {
+          "distance_usd": 40.0,
+          "cost_pct": 87.29890595133264
+        },
+        {
+          "distance_usd": 40.5,
+          "cost_pct": 87.15076854693051
+        },
+        {
+          "distance_usd": 41.0,
+          "cost_pct": 87.00735132472042
+        },
+        {
+          "distance_usd": 41.5,
+          "cost_pct": 86.86850488190461
+        },
+        {
+          "distance_usd": 42.0,
+          "cost_pct": 86.7340860163489
+        },
+        {
+          "distance_usd": 42.5,
+          "cost_pct": 86.60395740365402
+        },
+        {
+          "distance_usd": 43.0,
+          "cost_pct": 86.47798729447992
+        },
+        {
+          "distance_usd": 43.5,
+          "cost_pct": 86.35604923063971
+        },
+        {
+          "distance_usd": 44.0,
+          "cost_pct": 86.23802177860364
+        },
+        {
+          "distance_usd": 44.5,
+          "cost_pct": 86.12378827916596
+        },
+        {
+          "distance_usd": 45.0,
+          "cost_pct": 86.01323661212996
+        },
+        {
+          "distance_usd": 45.5,
+          "cost_pct": 85.90625897495839
+        },
+        {
+          "distance_usd": 46.0,
+          "cost_pct": 85.80275167442099
+        },
+        {
+          "distance_usd": 46.5,
+          "cost_pct": 85.70261493034805
+        },
+        {
+          "distance_usd": 47.0,
+          "cost_pct": 85.60575269066771
+        },
+        {
+          "distance_usd": 47.5,
+          "cost_pct": 85.51207245696932
+        },
+        {
+          "distance_usd": 48.0,
+          "cost_pct": 85.4214851198929
+        },
+        {
+          "distance_usd": 48.5,
+          "cost_pct": 85.33390480369803
+        },
+        {
+          "distance_usd": 49.0,
+          "cost_pct": 85.24924871941398
+        },
+        {
+          "distance_usd": 49.5,
+          "cost_pct": 85.16743702601782
+        },
+        {
+          "distance_usd": 50.0,
+          "cost_pct": 85.08839269912723
+        },
+        {
+          "distance_usd": 50.5,
+          "cost_pct": 85.01204140673315
+        },
+        {
+          "distance_usd": 51.0,
+          "cost_pct": 84.93831139153104
+        },
+        {
+          "distance_usd": 51.5,
+          "cost_pct": 84.86713335944134
+        },
+        {
+          "distance_usd": 52.0,
+          "cost_pct": 84.79844037393863
+        },
+        {
+          "distance_usd": 52.5,
+          "cost_pct": 84.73216775583614
+        },
+        {
+          "distance_usd": 53.0,
+          "cost_pct": 84.66825298819613
+        },
+        {
+          "distance_usd": 53.5,
+          "cost_pct": 84.60663562605998
+        },
+        {
+          "distance_usd": 54.0,
+          "cost_pct": 84.54725721071247
+        },
+        {
+          "distance_usd": 54.5,
+          "cost_pct": 84.49006118821418
+        },
+        {
+          "distance_usd": 55.0,
+          "cost_pct": 84.4349928319535
+        },
+        {
+          "distance_usd": 55.5,
+          "cost_pct": 84.3819991689868
+        },
+        {
+          "distance_usd": 56.0,
+          "cost_pct": 84.33102890995009
+        },
+        {
+          "distance_usd": 56.5,
+          "cost_pct": 84.28203238233972
+        },
+        {
+          "distance_usd": 57.0,
+          "cost_pct": 84.23496146697289
+        },
+        {
+          "distance_usd": 57.5,
+          "cost_pct": 84.18976953745133
+        },
+        {
+          "distance_usd": 58.0,
+          "cost_pct": 84.14641140246135
+        },
+        {
+          "distance_usd": 58.5,
+          "cost_pct": 84.10484325075612
+        },
+        {
+          "distance_usd": 59.0,
+          "cost_pct": 84.06502259867334
+        },
+        {
+          "distance_usd": 59.5,
+          "cost_pct": 84.02690824005279
+        },
+        {
+          "distance_usd": 60.0,
+          "cost_pct": 83.99046019842473
+        },
+        {
+          "distance_usd": 60.5,
+          "cost_pct": 83.95563968134933
+        },
+        {
+          "distance_usd": 61.0,
+          "cost_pct": 83.92240903679377
+        },
+        {
+          "distance_usd": 61.5,
+          "cost_pct": 83.89073171144102
+        },
+        {
+          "distance_usd": 62.0,
+          "cost_pct": 83.8605722108301
+        },
+        {
+          "distance_usd": 62.5,
+          "cost_pct": 83.831896061234
+        },
+        {
+          "distance_usd": 63.0,
+          "cost_pct": 83.80466977318648
+        },
+        {
+          "distance_usd": 63.5,
+          "cost_pct": 83.77886080657487
+        },
+        {
+          "distance_usd": 64.0,
+          "cost_pct": 83.75443753721996
+        },
+        {
+          "distance_usd": 64.5,
+          "cost_pct": 83.73136922486901
+        },
+        {
+          "distance_usd": 65.0,
+          "cost_pct": 83.70962598253217
+        },
+        {
+          "distance_usd": 65.5,
+          "cost_pct": 83.68917874709629
+        },
+        {
+          "distance_usd": 66.0,
+          "cost_pct": 83.66999925115432
+        },
+        {
+          "distance_usd": 66.5,
+          "cost_pct": 83.65205999599088
+        },
+        {
+          "distance_usd": 67.0,
+          "cost_pct": 83.6353342256694
+        },
+        {
+          "distance_usd": 67.5,
+          "cost_pct": 83.61979590216761
+        },
+        {
+          "distance_usd": 68.0,
+          "cost_pct": 83.60541968151227
+        },
+        {
+          "distance_usd": 68.5,
+          "cost_pct": 83.59218089086623
+        },
+        {
+          "distance_usd": 69.0,
+          "cost_pct": 83.58005550652307
+        },
+        {
+          "distance_usd": 69.5,
+          "cost_pct": 83.56902013276778
+        },
+        {
+          "distance_usd": 70.0,
+          "cost_pct": 83.55905198156348
+        },
+        {
+          "distance_usd": 70.5,
+          "cost_pct": 83.55012885302635
+        },
+        {
+          "distance_usd": 71.0,
+          "cost_pct": 83.54222911665308
+        },
+        {
+          "distance_usd": 71.5,
+          "cost_pct": 83.5353316932674
+        },
+        {
+          "distance_usd": 72.0,
+          "cost_pct": 83.52941603765291
+        },
+        {
+          "distance_usd": 72.5,
+          "cost_pct": 83.52446212184198
+        },
+        {
+          "distance_usd": 73.0,
+          "cost_pct": 83.52045041903195
+        },
+        {
+          "distance_usd": 73.5,
+          "cost_pct": 83.51736188810091
+        },
+        {
+          "distance_usd": 74.0,
+          "cost_pct": 83.51517795869714
+        },
+        {
+          "distance_usd": 74.5,
+          "cost_pct": 83.51388051687711
+        },
+        {
+          "distance_usd": 75.0,
+          "cost_pct": 83.51345189126879
+        }
+      ]
+    },
+    {
+      "id": "PUT",
+      "label_ru": "Хедж при падении цены",
+      "points": [
+        {
+          "distance_usd": 5,
+          "mean_cost_pct": 112.99257758375234,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 23,
+          "hedge_openings": 47,
+          "weeks_without_trades": 3,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 69.50127012360824,
+          "middle_half_week_cost_pct": [
+            4.792266509073205,
+            167.6955768547803
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.7222604888411
+          ],
+          "mean_omit_one_week_cost_pct": [
+            94.16339026754878,
+            117.51228068710243
+          ]
+        },
+        {
+          "distance_usd": 10,
+          "mean_cost_pct": 109.63362033862556,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 23,
+          "hedge_openings": 44,
+          "weeks_without_trades": 3,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 67.73148752413152,
+          "middle_half_week_cost_pct": [
+            4.794547810048982,
+            148.15736953006564
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.7174046990465
+          ],
+          "mean_omit_one_week_cost_pct": [
+            90.67026896420873,
+            114.0189651521706
+          ]
+        },
+        {
+          "distance_usd": 12.5,
+          "mean_cost_pct": 114.73220723717455,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 22,
+          "hedge_openings": 44,
+          "weeks_without_trades": 4,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 48.89055733166487,
+          "middle_half_week_cost_pct": [
+            4.7578905969169725,
+            181.3262411376968
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.7096356034103
+          ],
+          "mean_omit_one_week_cost_pct": [
+            95.97311010252513,
+            119.32149552666154
+          ]
+        },
+        {
+          "distance_usd": 15,
+          "mean_cost_pct": 103.98351652900612,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 21,
+          "hedge_openings": 41,
+          "weeks_without_trades": 5,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 48.88876149538626,
+          "middle_half_week_cost_pct": [
+            4.703410450521666,
+            150.72904856813372
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.70186671458
+          ],
+          "mean_omit_one_week_cost_pct": [
+            84.79478252158317,
+            108.14285719016637
+          ]
+        },
+        {
+          "distance_usd": 20,
+          "mean_cost_pct": 91.76421664889715,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 19,
+          "hedge_openings": 36,
+          "weeks_without_trades": 7,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 11.48386868185336,
+          "middle_half_week_cost_pct": [
+            1.1660756417465858,
+            140.27099790845386
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.6805033365708
+          ],
+          "mean_omit_one_week_cost_pct": [
+            72.0875651813902,
+            95.43478531485304
+          ]
+        },
+        {
+          "distance_usd": 25,
+          "mean_cost_pct": 95.7967692722955,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 19,
+          "hedge_openings": 37,
+          "weeks_without_trades": 7,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 53.39560825846024,
+          "middle_half_week_cost_pct": [
+            1.1630400673881915,
+            140.28637680303063
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.6436066394504
+          ],
+          "mean_omit_one_week_cost_pct": [
+            76.28289577760931,
+            99.62864004318732
+          ]
+        },
+        {
+          "distance_usd": 35,
+          "mean_cost_pct": 105.9061659641637,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 19,
+          "hedge_openings": 40,
+          "weeks_without_trades": 7,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 73.73945939078209,
+          "middle_half_week_cost_pct": [
+            1.1648905640641645,
+            134.07616565446043
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.6057438268176
+          ],
+          "mean_omit_one_week_cost_pct": [
+            86.79818284965754,
+            110.14241260273025
+          ]
+        },
+        {
+          "distance_usd": 45,
+          "mean_cost_pct": 112.37258491913836,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 17,
+          "hedge_openings": 40,
+          "weeks_without_trades": 9,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 73.77999766039181,
+          "middle_half_week_cost_pct": [
+            0.0,
+            130.20602228311412
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            583.5824460760773
+          ],
+          "mean_omit_one_week_cost_pct": [
+            93.5241904728608,
+            116.8674883159039
+          ]
+        },
+        {
+          "distance_usd": 55,
+          "mean_cost_pct": 99.30495196993645,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 16,
+          "hedge_openings": 38,
+          "weeks_without_trades": 10,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 74.92440663463188,
+          "middle_half_week_cost_pct": [
+            0.0,
+            133.26908010401314
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            458.2111160777727
+          ],
+          "mean_omit_one_week_cost_pct": [
+            84.948705405623,
+            103.27715004873392
+          ]
+        },
+        {
+          "distance_usd": 65,
+          "mean_cost_pct": 109.05024407107717,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 16,
+          "hedge_openings": 39,
+          "weeks_without_trades": 10,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 77.64492437660267,
+          "middle_half_week_cost_pct": [
+            0.0,
+            144.65331895583768
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            454.7439514702738
+          ],
+          "mean_omit_one_week_cost_pct": [
+            95.22249577510931,
+            113.41225383392026
+          ]
+        },
+        {
+          "distance_usd": 75,
+          "mean_cost_pct": 105.0162755602226,
+          "weeks_in_average": 26,
+          "weeks_with_hedging": 15,
+          "hedge_openings": 36,
+          "weeks_without_trades": 11,
+          "weeks_without_entry_scenario": 0,
+          "median_week_cost_pct": 34.561072542151805,
+          "middle_half_week_cost_pct": [
+            0.0,
+            191.52642790613618
+          ],
+          "historical_week_range_cost_pct": [
+            -0.0,
+            445.6466828287273
+          ],
+          "mean_omit_one_week_cost_pct": [
+            91.39105926948241,
+            109.2169265826315
+          ]
+        }
+      ],
+      "trend": [
+        {
+          "distance_usd": 5.0,
+          "cost_pct": 112.11670750538654
+        },
+        {
+          "distance_usd": 5.5,
+          "cost_pct": 111.49746477616968
+        },
+        {
+          "distance_usd": 6.0,
+          "cost_pct": 110.95151179149065
+        },
+        {
+          "distance_usd": 6.5,
+          "cost_pct": 110.46561140594335
+        },
+        {
+          "distance_usd": 7.0,
+          "cost_pct": 110.02968732686121
+        },
+        {
+          "distance_usd": 7.5,
+          "cost_pct": 109.63590740383384
+        },
+        {
+          "distance_usd": 8.0,
+          "cost_pct": 109.27807408745677
+        },
+        {
+          "distance_usd": 8.5,
+          "cost_pct": 108.95120690018882
+        },
+        {
+          "distance_usd": 9.0,
+          "cost_pct": 108.65124901108076
+        },
+        {
+          "distance_usd": 9.5,
+          "cost_pct": 108.37485637301624
+        },
+        {
+          "distance_usd": 10.0,
+          "cost_pct": 108.11924318941145
+        },
+        {
+          "distance_usd": 10.5,
+          "cost_pct": 107.88206667653039
+        },
+        {
+          "distance_usd": 11.0,
+          "cost_pct": 107.6613397853317
+        },
+        {
+          "distance_usd": 11.5,
+          "cost_pct": 107.45536417155742
+        },
+        {
+          "distance_usd": 12.0,
+          "cost_pct": 107.26267806451955
+        },
+        {
+          "distance_usd": 12.5,
+          "cost_pct": 107.08201525718768
+        },
+        {
+          "distance_usd": 13.0,
+          "cost_pct": 106.91227250717118
+        },
+        {
+          "distance_usd": 13.5,
+          "cost_pct": 106.75248337517728
+        },
+        {
+          "distance_usd": 14.0,
+          "cost_pct": 106.6017970447962
+        },
+        {
+          "distance_usd": 14.5,
+          "cost_pct": 106.45946103589039
+        },
+        {
+          "distance_usd": 15.0,
+          "cost_pct": 106.3248069898378
+        },
+        {
+          "distance_usd": 15.5,
+          "cost_pct": 106.19723889929672
+        },
+        {
+          "distance_usd": 16.0,
+          "cost_pct": 106.07622329891586
+        },
+        {
+          "distance_usd": 16.5,
+          "cost_pct": 105.96128104085493
+        },
+        {
+          "distance_usd": 17.0,
+          "cost_pct": 105.85198036008221
+        },
+        {
+          "distance_usd": 17.5,
+          "cost_pct": 105.74793099620642
+        },
+        {
+          "distance_usd": 18.0,
+          "cost_pct": 105.64877918608873
+        },
+        {
+          "distance_usd": 18.5,
+          "cost_pct": 105.55420337827603
+        },
+        {
+          "distance_usd": 19.0,
+          "cost_pct": 105.46391054902489
+        },
+        {
+          "distance_usd": 19.5,
+          "cost_pct": 105.37763302227839
+        },
+        {
+          "distance_usd": 20.0,
+          "cost_pct": 105.2951257138456
+        },
+        {
+          "distance_usd": 20.5,
+          "cost_pct": 105.21616373428797
+        },
+        {
+          "distance_usd": 21.0,
+          "cost_pct": 105.14054029644444
+        },
+        {
+          "distance_usd": 21.5,
+          "cost_pct": 105.06806488274118
+        },
+        {
+          "distance_usd": 22.0,
+          "cost_pct": 104.99856163490298
+        },
+        {
+          "distance_usd": 22.5,
+          "cost_pct": 104.93186793477055
+        },
+        {
+          "distance_usd": 23.0,
+          "cost_pct": 104.86783314991449
+        },
+        {
+          "distance_usd": 23.5,
+          "cost_pct": 104.80631752183876
+        },
+        {
+          "distance_usd": 24.0,
+          "cost_pct": 104.7471911779577
+        },
+        {
+          "distance_usd": 24.5,
+          "cost_pct": 104.69033325134468
+        },
+        {
+          "distance_usd": 25.0,
+          "cost_pct": 104.63563109459687
+        },
+        {
+          "distance_usd": 25.5,
+          "cost_pct": 104.58297957612281
+        },
+        {
+          "distance_usd": 26.0,
+          "cost_pct": 104.53228044880827
+        },
+        {
+          "distance_usd": 26.5,
+          "cost_pct": 104.48344178240532
+        },
+        {
+          "distance_usd": 27.0,
+          "cost_pct": 104.43637745216431
+        },
+        {
+          "distance_usd": 27.5,
+          "cost_pct": 104.39100667722606
+        },
+        {
+          "distance_usd": 28.0,
+          "cost_pct": 104.34725360314044
+        },
+        {
+          "distance_usd": 28.5,
+          "cost_pct": 104.30504692360184
+        },
+        {
+          "distance_usd": 29.0,
+          "cost_pct": 104.2643195371136
+        },
+        {
+          "distance_usd": 29.5,
+          "cost_pct": 104.22500823482588
+        },
+        {
+          "distance_usd": 30.0,
+          "cost_pct": 104.187053416251
+        },
+        {
+          "distance_usd": 30.5,
+          "cost_pct": 104.15039882995634
+        },
+        {
+          "distance_usd": 31.0,
+          "cost_pct": 104.11499133667841
+        },
+        {
+          "distance_usd": 31.5,
+          "cost_pct": 104.08078069259906
+        },
+        {
+          "distance_usd": 32.0,
+          "cost_pct": 104.0477193507842
+        },
+        {
+          "distance_usd": 32.5,
+          "cost_pct": 104.01576227901074
+        },
+        {
+          "distance_usd": 33.0,
+          "cost_pct": 103.98486679240526
+        },
+        {
+          "distance_usd": 33.5,
+          "cost_pct": 103.95499239949012
+        },
+        {
+          "distance_usd": 34.0,
+          "cost_pct": 103.92610066038485
+        },
+        {
+          "distance_usd": 34.5,
+          "cost_pct": 103.8981550560434
+        },
+        {
+          "distance_usd": 35.0,
+          "cost_pct": 103.8711208675257
+        },
+        {
+          "distance_usd": 35.5,
+          "cost_pct": 103.8449650644052
+        },
+        {
+          "distance_usd": 36.0,
+          "cost_pct": 103.81965620150594
+        },
+        {
+          "distance_usd": 36.5,
+          "cost_pct": 103.79516432324374
+        },
+        {
+          "distance_usd": 37.0,
+          "cost_pct": 103.77146087491816
+        },
+        {
+          "distance_usd": 37.5,
+          "cost_pct": 103.74851862036586
+        },
+        {
+          "distance_usd": 38.0,
+          "cost_pct": 103.72631156544277
+        },
+        {
+          "distance_usd": 38.5,
+          "cost_pct": 103.704814886854
+        },
+        {
+          "distance_usd": 39.0,
+          "cost_pct": 103.68400486589454
+        },
+        {
+          "distance_usd": 39.5,
+          "cost_pct": 103.66385882670592
+        },
+        {
+          "distance_usd": 40.0,
+          "cost_pct": 103.64435507868897
+        },
+        {
+          "distance_usd": 40.5,
+          "cost_pct": 103.62547286274628
+        },
+        {
+          "distance_usd": 41.0,
+          "cost_pct": 103.60719230105693
+        },
+        {
+          "distance_usd": 41.5,
+          "cost_pct": 103.58949435011263
+        },
+        {
+          "distance_usd": 42.0,
+          "cost_pct": 103.57236075676772
+        },
+        {
+          "distance_usd": 42.5,
+          "cost_pct": 103.55577401707733
+        },
+        {
+          "distance_usd": 43.0,
+          "cost_pct": 103.53971733771704
+        },
+        {
+          "distance_usd": 43.5,
+          "cost_pct": 103.52417459979506
+        },
+        {
+          "distance_usd": 44.0,
+          "cost_pct": 103.50913032488349
+        },
+        {
+          "distance_usd": 44.5,
+          "cost_pct": 103.49456964310984
+        },
+        {
+          "distance_usd": 45.0,
+          "cost_pct": 103.48047826316281
+        },
+        {
+          "distance_usd": 45.5,
+          "cost_pct": 103.46684244407805
+        },
+        {
+          "distance_usd": 46.0,
+          "cost_pct": 103.4536489686808
+        },
+        {
+          "distance_usd": 46.5,
+          "cost_pct": 103.4408851185714
+        },
+        {
+          "distance_usd": 47.0,
+          "cost_pct": 103.42853865054924
+        },
+        {
+          "distance_usd": 47.5,
+          "cost_pct": 103.41659777437827
+        },
+        {
+          "distance_usd": 48.0,
+          "cost_pct": 103.4050511318051
+        },
+        {
+          "distance_usd": 48.5,
+          "cost_pct": 103.39388777674702
+        },
+        {
+          "distance_usd": 49.0,
+          "cost_pct": 103.38309715657405
+        },
+        {
+          "distance_usd": 49.5,
+          "cost_pct": 103.37266909441394
+        },
+        {
+          "distance_usd": 50.0,
+          "cost_pct": 103.36259377241531
+        },
+        {
+          "distance_usd": 50.5,
+          "cost_pct": 103.352861715908
+        },
+        {
+          "distance_usd": 51.0,
+          "cost_pct": 103.3434637784045
+        },
+        {
+          "distance_usd": 51.5,
+          "cost_pct": 103.33439112739028
+        },
+        {
+          "distance_usd": 52.0,
+          "cost_pct": 103.32563523085459
+        },
+        {
+          "distance_usd": 52.5,
+          "cost_pct": 103.31718784451657
+        },
+        {
+          "distance_usd": 53.0,
+          "cost_pct": 103.30904099970465
+        },
+        {
+          "distance_usd": 53.5,
+          "cost_pct": 103.30118699185046
+        },
+        {
+          "distance_usd": 54.0,
+          "cost_pct": 103.29361836956056
+        },
+        {
+          "distance_usd": 54.5,
+          "cost_pct": 103.28632792423224
+        },
+        {
+          "distance_usd": 55.0,
+          "cost_pct": 103.27930868018163
+        },
+        {
+          "distance_usd": 55.5,
+          "cost_pct": 103.2725538852548
+        },
+        {
+          "distance_usd": 56.0,
+          "cost_pct": 103.26605700189391
+        },
+        {
+          "distance_usd": 56.5,
+          "cost_pct": 103.25981169863297
+        },
+        {
+          "distance_usd": 57.0,
+          "cost_pct": 103.25381184199877
+        },
+        {
+          "distance_usd": 57.5,
+          "cost_pct": 103.24805148879469
+        },
+        {
+          "distance_usd": 58.0,
+          "cost_pct": 103.24252487874604
+        },
+        {
+          "distance_usd": 58.5,
+          "cost_pct": 103.2372264274872
+        },
+        {
+          "distance_usd": 59.0,
+          "cost_pct": 103.23215071987211
+        },
+        {
+          "distance_usd": 59.5,
+          "cost_pct": 103.22729250359045
+        },
+        {
+          "distance_usd": 60.0,
+          "cost_pct": 103.22264668307345
+        },
+        {
+          "distance_usd": 60.5,
+          "cost_pct": 103.21820831367373
+        },
+        {
+          "distance_usd": 61.0,
+          "cost_pct": 103.21397259610501
+        },
+        {
+          "distance_usd": 61.5,
+          "cost_pct": 103.20993487112791
+        },
+        {
+          "distance_usd": 62.0,
+          "cost_pct": 103.20609061446935
+        },
+        {
+          "distance_usd": 62.5,
+          "cost_pct": 103.2024354319632
+        },
+        {
+          "distance_usd": 63.0,
+          "cost_pct": 103.19896505490141
+        },
+        {
+          "distance_usd": 63.5,
+          "cost_pct": 103.19567533558453
+        },
+        {
+          "distance_usd": 64.0,
+          "cost_pct": 103.19256224306177
+        },
+        {
+          "distance_usd": 64.5,
+          "cost_pct": 103.1896218590514
+        },
+        {
+          "distance_usd": 65.0,
+          "cost_pct": 103.18685037403212
+        },
+        {
+          "distance_usd": 65.5,
+          "cost_pct": 103.18424408349742
+        },
+        {
+          "distance_usd": 66.0,
+          "cost_pct": 103.18179938436482
+        },
+        {
+          "distance_usd": 66.5,
+          "cost_pct": 103.17951277153256
+        },
+        {
+          "distance_usd": 67.0,
+          "cost_pct": 103.17738083457652
+        },
+        {
+          "distance_usd": 67.5,
+          "cost_pct": 103.175400254581
+        },
+        {
+          "distance_usd": 68.0,
+          "cost_pct": 103.17356780109672
+        },
+        {
+          "distance_usd": 68.5,
+          "cost_pct": 103.17188032922016
+        },
+        {
+          "distance_usd": 69.0,
+          "cost_pct": 103.17033477678876
+        },
+        {
+          "distance_usd": 69.5,
+          "cost_pct": 103.16892816168644
+        },
+        {
+          "distance_usd": 70.0,
+          "cost_pct": 103.16765757925423
+        },
+        {
+          "distance_usd": 70.5,
+          "cost_pct": 103.16652019980168
+        },
+        {
+          "distance_usd": 71.0,
+          "cost_pct": 103.16551326621398
+        },
+        {
+          "distance_usd": 71.5,
+          "cost_pct": 103.16463409165074
+        },
+        {
+          "distance_usd": 72.0,
+          "cost_pct": 103.16388005733238
+        },
+        {
+          "distance_usd": 72.5,
+          "cost_pct": 103.16324861040998
+        },
+        {
+          "distance_usd": 73.0,
+          "cost_pct": 103.16273726191525
+        },
+        {
+          "distance_usd": 73.5,
+          "cost_pct": 103.1623435847868
+        },
+        {
+          "distance_usd": 74.0,
+          "cost_pct": 103.16206521196955
+        },
+        {
+          "distance_usd": 74.5,
+          "cost_pct": 103.16189983458418
+        },
+        {
+          "distance_usd": 75.0,
+          "cost_pct": 103.16184520016336
+        }
+      ]
+    }
+  ]
+}
