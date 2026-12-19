@@ -1,14 +1,16 @@
 {
   "schema_version": "1.0.0",
   "asset": "BTC",
-  "release_id": "2026-12-12-btc-weekly-dec11-v1",
-  "chart_path": "assets/BTC/releases/2026-12-12-btc-weekly-dec11-v1/chart.json",
-  "manifest_path": "assets/BTC/releases/2026-12-12-btc-weekly-dec11-v1/manifest.json",
-  "chart_sha256": "e969e4d369ead6cfdb9e194df2a8cb5842f3f0ad25c6aa4679e77708f4a775d2",
-  "phases_path": "assets/BTC/releases/2026-12-12-btc-weekly-dec11-v1/phases.json",
-  "phases_sha256": "207a2a6e922d10b31d56a26e047b7a2b8f502c3ff23ca98137472195e9c8924c",
-  "vol_correction_path": "assets/BTC/releases/2026-12-12-btc-weekly-dec11-v1/vol_correction.json",
-  "vol_correction_sha256": "33950e24d38db17bb8906cd2d3b8f0d8e62084db134c90cd35a4b71fcd75c8f7",
-  "vol_correction_v2_path": "assets/BTC/releases/2026-12-12-btc-weekly-dec11-v1/vol_correction_v2.json",
-  "vol_correction_v2_sha256": "1e3316d61a235c3fb1860ec193958af6b2ecad26b636b3a522bf2b52751cfb98"
+  "release_id": "2026-12-19-btc-weekly-dec18-v1",
+  "chart_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/chart.json",
+  "manifest_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/manifest.json",
+  "chart_sha256": "06251bcdc6afc674625dc541da10b14b2dc508ac27524c215598996ca4beb8d3",
+  "phases_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/phases.json",
+  "phases_sha256": "3a66878c9b3dc17d09fc4899ab5e72dd0c56de7c981625968c77c47ac2b27c27",
+  "vol_correction_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/vol_correction.json",
+  "vol_correction_sha256": "a22124fe4015fcc686b857bbe4cb99f33d365f7be42101f5c0a97abd1d38d64f",
+  "vol_correction_v2_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/vol_correction_v2.json",
+  "vol_correction_v2_sha256": "b9ece8d96f494a6dae473d82b857fea10c234699bd47c54f082832c2fb24e748",
+  "vol_correction_v3_path": "assets/BTC/releases/2026-12-19-btc-weekly-dec18-v1/vol_correction_v3.json",
+  "vol_correction_v3_sha256": "82f9c1a8e9cc7208fe9ccbcc3557a184afe5d63e55c23ba8b8247c3f60c4caad"
 }

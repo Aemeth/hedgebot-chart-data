@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-19-btc-weekly-dec18-v1",
+  "asset": "BTC",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 47112,
+      "sha256": "06251bcdc6afc674625dc541da10b14b2dc508ac27524c215598996ca4beb8d3"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 3604,
+      "sha256": "1aa64ac74d3d45ef718b29152d966ab96508c0bf8096af00de084aa48a79da59"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 298098,
+      "sha256": "3a66878c9b3dc17d09fc4899ab5e72dd0c56de7c981625968c77c47ac2b27c27"
+    },
+    {
+      "path": "vol_correction.json",
+      "bytes": 8698,
+      "sha256": "a22124fe4015fcc686b857bbe4cb99f33d365f7be42101f5c0a97abd1d38d64f"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8665,
+      "sha256": "b9ece8d96f494a6dae473d82b857fea10c234699bd47c54f082832c2fb24e748"
+    },
+    {
+      "path": "vol_correction_v3.json",
+      "bytes": 9118,
+      "sha256": "82f9c1a8e9cc7208fe9ccbcc3557a184afe5d63e55c23ba8b8247c3f60c4caad"
+    }
+  ]
+}
