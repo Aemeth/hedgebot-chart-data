@@ -36,8 +36,8 @@
     },
     {
       "path": "vol_correction_v4.json",
-      "bytes": 236610,
-      "sha256": "acd24e894d8f44b67d563514ce6cc5c45893091cb7b9e878b4f444551d094d16"
+      "bytes": 214585,
+      "sha256": "0100fecf7e8fafb97659fafe836cb11dddca931c1b7d4c5559afa7c8734cf582"
     }
   ]
 }

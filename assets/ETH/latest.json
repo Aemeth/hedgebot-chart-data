@@ -14,5 +14,5 @@
   "vol_correction_v3_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/vol_correction_v3.json",
   "vol_correction_v3_sha256": "81d3132139ad1b11cab2400d33f75f2746641d62dd9dfef6de792135bf6158d3",
   "vol_correction_v4_path": "assets/ETH/releases/2026-12-19-eth-weekly-dec18-k18-v1/vol_correction_v4.json",
-  "vol_correction_v4_sha256": "acd24e894d8f44b67d563514ce6cc5c45893091cb7b9e878b4f444551d094d16"
+  "vol_correction_v4_sha256": "0100fecf7e8fafb97659fafe836cb11dddca931c1b7d4c5559afa7c8734cf582"
 }
