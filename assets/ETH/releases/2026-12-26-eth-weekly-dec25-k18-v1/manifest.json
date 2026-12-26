@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-26-eth-weekly-dec25-k18-v1",
+  "asset": "ETH",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 45360,
+      "sha256": "5f8e2f7f3b8f6e9b51f595f8b87988a8ca0b7f5b2f939a1cf2b6833ea18bfff2"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 3832,
+      "sha256": "b8ba5fdd0523e5ac552feb5eceb5758190b783549cb98c904285a329694f6d0a"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 287555,
+      "sha256": "ba8b3fb8393e34aaf9606623343393cf648b4e2d9e955a7cfa5320289c205e38"
+    },
+    {
+      "path": "vol_correction.json",
+      "bytes": 8696,
+      "sha256": "17071e4c8266938af6aec321cdb430f1eab608627eda8236de7454f3dc4ef10a"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8703,
+      "sha256": "987e82e07b037b47d0952106e8ff56434f3cf7ca7072a71fa1833a39cdbd4aa5"
+    },
+    {
+      "path": "vol_correction_v3.json",
+      "bytes": 9107,
+      "sha256": "a82e13bdabecc57df4a6a79aa4395e00bc3e76394765098bc6c6b38afa9cb940"
+    },
+    {
+      "path": "vol_correction_v4.json",
+      "bytes": 215063,
+      "sha256": "e8e4a151d1c3a93a39ecb386c03d58e292d6514ef0d22b82c9034883955fb2de"
+    }
+  ]
+}
