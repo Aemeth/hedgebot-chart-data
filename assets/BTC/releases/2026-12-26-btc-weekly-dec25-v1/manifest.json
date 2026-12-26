@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-26-btc-weekly-dec25-v1",
+  "asset": "BTC",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 47109,
+      "sha256": "94d93530486dcd90706141602cb8a11d14b7ea2086668c6a1424a5a0c38572f4"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 3604,
+      "sha256": "24f226d3f25f199dfd5ba17382581a2c5cacc70f47252893fa0ccfe02e474e65"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 297958,
+      "sha256": "45075d86fabd55a117858caf15a8bb6ba0a19e425c2239ec3eaffd78f7b67283"
+    },
+    {
+      "path": "vol_correction.json",
+      "bytes": 8698,
+      "sha256": "07139b23df9daf81302e6841b2ae5d90f6fbb3810dd09c43bfe33ae8bc7ca2cf"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8652,
+      "sha256": "ed42e76849b2fd493ee4e6ce5c5a49454d39ac0e04ed0ba155ea4761f6f3044c"
+    },
+    {
+      "path": "vol_correction_v3.json",
+      "bytes": 9090,
+      "sha256": "43a0e8f0574c7f21247dc6983418c7975023ae94d75f1e458079884d67b1f695"
+    },
+    {
+      "path": "vol_correction_v4.json",
+      "bytes": 211849,
+      "sha256": "5dccaa37ef81c2efba914727a84df07f59be9c0ba05f29262dc73804a478aadc"
+    }
+  ]
+}
