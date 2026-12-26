@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "asset": "SOL",
-  "release_id": "2026-12-19-sol-weekly-dec18-v1",
-  "chart_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/chart.json",
-  "manifest_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/manifest.json",
-  "chart_sha256": "ba3a363e48bf118ca462c9593ba8a9223516b7637e1bfa837ec55794dd6c4ed6",
-  "phases_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/phases.json",
-  "phases_sha256": "3e8dadf28a2ad470c1b6c161adfa229c99b833b0f8bb8beb1c76631d379cd0ce",
-  "vol_correction_v2_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/vol_correction_v2.json",
-  "vol_correction_v2_sha256": "df5eff516473f251daad39eb6b81ec4abe9e55e3979bc33e695e71a6f39d4917",
-  "vol_correction_v3_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/vol_correction_v3.json",
-  "vol_correction_v3_sha256": "e6518c7516a029e2de586fd43541eabbcb10fd26842c26ca3a4019d7e4af20f7",
-  "vol_correction_v4_path": "assets/SOL/releases/2026-12-19-sol-weekly-dec18-v1/vol_correction_v4.json",
-  "vol_correction_v4_sha256": "c34fa6deb9fce4cfb0c86ab4cf41753e72b4b823825179e9aec7fb6d6efa9ee2"
+  "release_id": "2026-12-26-sol-weekly-dec25-v1",
+  "chart_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/chart.json",
+  "manifest_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/manifest.json",
+  "chart_sha256": "2bf12954a8c2c60b31a1985a31944ff782f706d6a00144c8a606984678daef53",
+  "phases_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/phases.json",
+  "phases_sha256": "835f721188343e7ee50491ccd4504a0414c6b5244910d48eeacecf5ce7c62d5e",
+  "vol_correction_v2_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/vol_correction_v2.json",
+  "vol_correction_v2_sha256": "dc0ddc1633a472d807e9af698ac4d09e7eeecdfbf18bd3ac01d047dc8486a062",
+  "vol_correction_v3_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/vol_correction_v3.json",
+  "vol_correction_v3_sha256": "31c4457ce30505b7fc70a47ccb2ff85aeef63500cb3b3675d53a94de9527807e",
+  "vol_correction_v4_path": "assets/SOL/releases/2026-12-26-sol-weekly-dec25-v1/vol_correction_v4.json",
+  "vol_correction_v4_sha256": "4dd2da75db7eab41d11865e2eac4d5528dbbff66b27da1cad41678c94b9c883c"
 }

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "2026-12-26-sol-weekly-dec25-v1",
+  "asset": "SOL",
+  "status": "VERIFIED",
+  "files": [
+    {
+      "path": "chart.json",
+      "bytes": 42546,
+      "sha256": "2bf12954a8c2c60b31a1985a31944ff782f706d6a00144c8a606984678daef53"
+    },
+    {
+      "path": "chart.csv",
+      "bytes": 2903,
+      "sha256": "f7729515dd4118278519dedfad988d905c4b52d3fdfa5a81ef58877fa4e41462"
+    },
+    {
+      "path": "phases.json",
+      "bytes": 267448,
+      "sha256": "835f721188343e7ee50491ccd4504a0414c6b5244910d48eeacecf5ce7c62d5e"
+    },
+    {
+      "path": "vol_correction_v2.json",
+      "bytes": 8499,
+      "sha256": "dc0ddc1633a472d807e9af698ac4d09e7eeecdfbf18bd3ac01d047dc8486a062"
+    },
+    {
+      "path": "vol_correction_v3.json",
+      "bytes": 8903,
+      "sha256": "31c4457ce30505b7fc70a47ccb2ff85aeef63500cb3b3675d53a94de9527807e"
+    },
+    {
+      "path": "vol_correction_v4.json",
+      "bytes": 213486,
+      "sha256": "4dd2da75db7eab41d11865e2eac4d5528dbbff66b27da1cad41678c94b9c883c"
+    }
+  ]
+}
